@@ -47,8 +47,8 @@ const GetProductComponent = () => {
 
             {products.map((product) => (
                 <div className="col-md-3 justify-content-center mb-4">
-                    <h2 className="tex-center text-info bg-dark">get_products</h2>
-                    <div className="card  shadow card-margin">
+
+                    <div className="card  shadow card-margin ">
                         <img src={img_url + product.product_image} alt="" className="product_img mt-4" />
                         <div className="card-body">
                             <h5 className="mt-2"> {product.product_name}</h5>
